@@ -1,0 +1,18 @@
+# NovelForge 示例配置
+
+api:
+  base_url: "https://api.openai.com/v1"
+  api_key: "sk-your-key-here"
+  model: "gpt-4o"
+  temperature: 0.8
+  max_tokens: 4000
+
+project:
+  title: "星辰大海"
+  genre: "科幻"
+  language: "zh"
+  total_chapters: 10
+  words_per_chapter: 2000
+
+output:
+  dir: "output"

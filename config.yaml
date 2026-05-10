@@ -1,0 +1,19 @@
+# NovelForge 配置文件
+# 兼容 OpenAI 格式的 API 配置
+
+api:
+  base_url: "https://api.openai.com/v1"  # 可替换为其他兼容 OpenAI 格式的 API
+  api_key: "your-api-key-here"
+  model: "gpt-4o"  # 可替换为其他模型
+  temperature: 0.8
+  max_tokens: 4000
+
+project:
+  title: ""  # 小说标题
+  genre: ""  # 小说类型（科幻、奇幻、言情等）
+  language: "zh"  # 语言：zh（中文）、en（英文）
+  total_chapters: 20  # 总章节数
+  words_per_chapter: 3000  # 每章目标字数
+
+output:
+  dir: "output"  # 输出目录
